@@ -1,0 +1,14 @@
+{
+  "plugins": [
+    {
+      "id": "wiiu",
+      "name": "Wii U (WUD/WUX)",
+      "description": "Decrypts and mounts Wii U disc images using keys.txt.",
+      "version": "1.0.0",
+      "abi_version": 1,
+      "size_bytes": 142800,
+      "sha256": "<lowercase 64-character sha256 hash>",
+      "url": "https://github.com/dhsora95/OSTinato-Plugins/releases/download/wiiu-v1.0.0/wiiu.ostp"
+    }
+  ]
+}
